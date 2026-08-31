@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+
+/* =========================
+   Header
+========================= */
+
+header {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+
+/* =========================
+   Navigation
+========================= */
+
+nav {
+    background-color: #0d6efd;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+
+/* =========================
+   Welcome
+========================= */
+
+.welcome {
+    background-color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.welcome h2 {
+    color: #183153;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+
+/* =========================
+   Buttons
+========================= */
+
+button {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #183153;
+}
+
+
+/* =========================
+   Cards
+========================= */
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.container > h2 {
+    text-align: center;
+    color: #183153;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    min-height: 230px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #0d6efd;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   About
+========================= */
+
+.about {
+    background-color: white;
+    width: 90%;
+    margin: 30px auto;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.about h2 {
+    color: #183153;
+    margin-bottom: 15px;
+}
+
+.about p {
+    line-height: 1.7;
+    color: #555;
+}
+
+
+/* =========================
+   Student Registration Form
+========================= */
+
+.form-section {
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #183153;
+    margin-bottom: 25px;
+}
+
+.form-section form {
+    width: 100%;
+}
+
+.form-section label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-section input,
+.form-section select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+    background-color: white;
+}
+
+.form-section input:focus,
+.form-section select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 4px rgba(13, 110, 253, 0.25);
+}
+
+.form-section button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    font-size: 16px;
+}
+
+.success {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* =========================
+   Contact
+========================= */
+
+.contact {
+    background-color: #e9f2ff;
+    text-align: center;
+    padding: 35px;
+    margin-top: 30px;
+}
+
+.contact h2 {
+    color: #183153;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 8px;
+}
+
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .welcome h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .form-section {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .form-section h2 {
+        font-size: 24px;
+    }
+}
